@@ -19,11 +19,12 @@ Status: release candidate. The repository will be public soon.
 | Project | Description |
 |---|---|
 | [gcp-serverless-data-platform](https://github.com/juniorverli/gcp-serverless-data-platform) | Serverless data platform on GCP: synthetic TPC-H data generated with DuckDB, Pub/Sub, BigQuery, dbt models in bronze, silver and gold layers, Cloud Workflows and Terraform |
+| [pokeapi-pipeline](https://github.com/juniorverli/pokeapi-pipeline) | PokéAPI extracted and normalised with dlt into Parquet on object storage, queried with DuckDB in a notebook |
 | [duckdb-tpcds-generator](https://github.com/juniorverli/duckdb-tpcds-generator) | TPC-DS benchmark data generated with DuckDB and exported to Parquet |
 | [trino-basic-auth-lab](https://github.com/juniorverli/trino-basic-auth-lab) | Trino with password authentication over HTTPS, in Docker Compose |
 | [stranger-things-morse-decoder](https://github.com/juniorverli/stranger-things-morse-decoder) | Decodes the Morse code hidden in a Stranger Things trailer with OpenCV |
 
-Planned: a dlt pipeline for the PokéAPI (Parquet on MinIO, queried with DuckDB), a CDC lab, and a streaming project about flights affected by weather.
+Planned: a streaming project about flights affected by weather (CDC, Kafka, Flink SQL, Paimon with Iceberg metadata), a lakehouse on open bike-share and weather data from Dublin, Toronto and Montreal (Trino, Apache Polaris, Iceberg, Superset with MCP), and a benchmark of Paimon with Iceberg metadata against native Iceberg.
 
 ## What I work on
 
